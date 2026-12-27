@@ -1,0 +1,272 @@
+[{"stream_name":"stdout","time":2.431777303,"data":"  [pip] skip mne (already present)\n"}
+,{"stream_name":"stdout","time":7.660613595,"data":"  [pip] antropy OK\n"}
+,{"stream_name":"stdout","time":10.734590795999999,"data":"  [pip] PyWavelets OK\n"}
+,{"stream_name":"stdout","time":12.207757458,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.6/84.6 kB 2.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":14.357946475,"data":"  [pip] pygam OK\n"}
+,{"stream_name":"stdout","time":17.432896672,"data":"  [pip] imbalanced-learn OK\n"}
+,{"stream_name":"stdout","time":18.920166838,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 132.3/132.3 kB 1.3 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":21.055766026,"data":"  [pip] pyriemann OK\n"}
+,{"stream_name":"stderr","time":36.97993422,"data":"2026-04-16 03:47:14.892449: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.161522452,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":37.161558473,"data":"E0000 00:00:1776311235.074085       7 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.21865081,"data":"E0000 00:00:1776311235.131162       7 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.689987209,"data":"W0000 00:00:1776311235.602562       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.690020784,"data":"W0000 00:00:1776311235.602619       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.690025288,"data":"W0000 00:00:1776311235.602627       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.690029272,"data":"W0000 00:00:1776311235.602632       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stdout","time":55.09008696,"data":"[GPU] TF sees 1 GPU(s)\n"}
+,{"stream_name":"stdout","time":55.090584492,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":55.090599372,"data":"  MEGA PIPELINE v3.0 - 20+ Models + Ensembles + Federated Learning\n"}
+,{"stream_name":"stdout","time":55.090605408,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":55.090627705,"data":"\n"}
+,{"stream_name":"stdout","time":55.090633668,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":55.090639188,"data":"  MEGA PIPELINE v13 - HYBRID SUBJECT-LEVEL\n"}
+,{"stream_name":"stdout","time":55.090644623,"data":"  High-dim stats + compact biomarkers + specialists + ensembles\n"}
+,{"stream_name":"stdout","time":55.090649676,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":55.090654753,"data":"\n"}
+,{"stream_name":"stdout","time":55.090671427,"data":"[DL] Downloading OpenNeuro ds004504 ...\n"}
+,{"stream_name":"stdout","time":55.721087618,"data":"  Downloading 88 files ...\n"}
+,{"stream_name":"stdout","time":98.098120028,"data":"  Done: 88/88\n"}
+,{"stream_name":"stdout","time":98.101062849,"data":"[LOAD] 88 subjects in participants.tsv\n"}
+,{"stream_name":"stdout","time":174.280316569,"data":"[LOAD] 88 subjects loaded\n"}
+,{"stream_name":"stdout","time":182.253059696,"data":"[PREP] 10560 epochs | AD=4320 FTD=2760 CN=3480\n"}
+,{"stream_name":"stdout","time":182.888337516,"data":"[FEAT] 1134 features/epoch, extracting 10560 epochs ...\n"}
+,{"stream_name":"stderr","time":182.894541816,"data":"[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.\n"}
+,{"stream_name":"stderr","time":190.807849172,"data":"[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:    7.9s\n"}
+,{"stream_name":"stderr","time":199.873001525,"data":"[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:   17.0s\n"}
+,{"stream_name":"stderr","time":214.70417863,"data":"[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed:   31.8s\n"}
+,{"stream_name":"stderr","time":235.238654613,"data":"[Parallel(n_jobs=2)]: Done 284 tasks      | elapsed:   52.4s\n"}
+,{"stream_name":"stderr","time":261.615145754,"data":"[Parallel(n_jobs=2)]: Done 446 tasks      | elapsed:  1.3min\n"}
+,{"stream_name":"stderr","time":294.045579819,"data":"[Parallel(n_jobs=2)]: Done 644 tasks      | elapsed:  1.9min\n"}
+,{"stream_name":"stderr","time":332.518003783,"data":"[Parallel(n_jobs=2)]: Done 878 tasks      | elapsed:  2.5min\n"}
+,{"stream_name":"stderr","time":378.824431698,"data":"[Parallel(n_jobs=2)]: Done 1148 tasks      | elapsed:  3.3min\n"}
+,{"stream_name":"stderr","time":431.165710018,"data":"[Parallel(n_jobs=2)]: Done 1454 tasks      | elapsed:  4.1min\n"}
+,{"stream_name":"stderr","time":489.013413073,"data":"[Parallel(n_jobs=2)]: Done 1796 tasks      | elapsed:  5.1min\n"}
+,{"stream_name":"stderr","time":552.729468373,"data":"[Parallel(n_jobs=2)]: Done 2174 tasks      | elapsed:  6.2min\n"}
+,{"stream_name":"stderr","time":622.574295605,"data":"[Parallel(n_jobs=2)]: Done 2588 tasks      | elapsed:  7.3min\n"}
+,{"stream_name":"stderr","time":698.855864541,"data":"[Parallel(n_jobs=2)]: Done 3038 tasks      | elapsed:  8.6min\n"}
+,{"stream_name":"stderr","time":781.173792199,"data":"[Parallel(n_jobs=2)]: Done 3524 tasks      | elapsed: 10.0min\n"}
+,{"stream_name":"stderr","time":869.342594261,"data":"[Parallel(n_jobs=2)]: Done 4046 tasks      | elapsed: 11.4min\n"}
+,{"stream_name":"stderr","time":964.093057356,"data":"[Parallel(n_jobs=2)]: Done 4604 tasks      | elapsed: 13.0min\n"}
+,{"stream_name":"stderr","time":1066.902205781,"data":"[Parallel(n_jobs=2)]: Done 5198 tasks      | elapsed: 14.7min\n"}
+,{"stream_name":"stderr","time":1174.361327128,"data":"[Parallel(n_jobs=2)]: Done 5828 tasks      | elapsed: 16.5min\n"}
+,{"stream_name":"stderr","time":1288.851493394,"data":"[Parallel(n_jobs=2)]: Done 6494 tasks      | elapsed: 18.4min\n"}
+,{"stream_name":"stderr","time":1408.160594063,"data":"[Parallel(n_jobs=2)]: Done 7196 tasks      | elapsed: 20.4min\n"}
+,{"stream_name":"stderr","time":1534.56649859,"data":"[Parallel(n_jobs=2)]: Done 7934 tasks      | elapsed: 22.5min\n"}
+,{"stream_name":"stderr","time":1666.276266558,"data":"[Parallel(n_jobs=2)]: Done 8708 tasks      | elapsed: 24.7min\n"}
+,{"stream_name":"stderr","time":1802.820875554,"data":"[Parallel(n_jobs=2)]: Done 9518 tasks      | elapsed: 27.0min\n"}
+,{"stream_name":"stderr","time":1946.163603632,"data":"[Parallel(n_jobs=2)]: Done 10364 tasks      | elapsed: 29.4min\n"}
+,{"stream_name":"stderr","time":1978.819711545,"data":"[Parallel(n_jobs=2)]: Done 10560 out of 10560 | elapsed: 29.9min finished\n"}
+,{"stream_name":"stdout","time":1979.193868507,"data":"[FEAT] Done: (10560, 1134) in 1796s\n"}
+,{"stream_name":"stdout","time":2002.077560562,"data":"\n"}
+,{"stream_name":"stdout","time":2002.077605528,"data":"[SUBJ-AGG] Subject-level feature aggregation:\n"}
+,{"stream_name":"stdout","time":2002.077612112,"data":"  88 subjects x 11340 aggregated features\n"}
+,{"stream_name":"stdout","time":2002.077617374,"data":"  (1134 epoch-features x 10 statistical moments)\n"}
+,{"stream_name":"stdout","time":2002.077622597,"data":"  AD=36 FTD=23 CN=29\n"}
+,{"stream_name":"stdout","time":2016.173311908,"data":"[SUBJ-COMPACT] 88 subjects x 687 compact biomarkers\n"}
+,{"stream_name":"stdout","time":2016.173355537,"data":"\n"}
+,{"stream_name":"stdout","time":2016.173359404,"data":"  Total subjects: 88\n"}
+,{"stream_name":"stdout","time":2016.173363149,"data":"  High-dim features: 11340\n"}
+,{"stream_name":"stdout","time":2016.173367631,"data":"  Compact features:  687\n"}
+,{"stream_name":"stdout","time":2016.173373723,"data":"  AD=36 FTD=23 CN=29\n"}
+,{"stream_name":"stdout","time":2016.173720299,"data":"\n"}
+,{"stream_name":"stdout","time":2016.173729626,"data":"[AUGMENT] Precomputing 4 bootstrapped views for both branches...\n"}
+,{"stream_name":"stdout","time":2058.728368858,"data":"  88 subjects x 5 views = 440 vectors per branch\n"}
+,{"stream_name":"stdout","time":2058.728418275,"data":"  Training per fold: ~435 augmented samples\n"}
+,{"stream_name":"stdout","time":2058.728426538,"data":"  Augmentation precompute: 42.6s\n"}
+,{"stream_name":"stdout","time":2058.728432052,"data":"\n"}
+,{"stream_name":"stdout","time":2058.728437252,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2058.728441996,"data":"  HYBRID LOOCV EVALUATION\n"}
+,{"stream_name":"stdout","time":2058.728446525,"data":"  High branch: 8 runs\n"}
+,{"stream_name":"stdout","time":2058.728450994,"data":"  Compact branch: 10 runs\n"}
+,{"stream_name":"stdout","time":2058.728455508,"data":"  Specialist models: 3 runs\n"}
+,{"stream_name":"stdout","time":2058.728459983,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2058.728466274,"data":"\n"}
+,{"stream_name":"stdout","time":2058.728470747,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2058.728473897,"data":"  HD BRANCH\n"}
+,{"stream_name":"stdout","time":2058.72847693,"data":"  2 feature configs x 4 models\n"}
+,{"stream_name":"stdout","time":2058.728480182,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2058.728483354,"data":"\n"}
+,{"stream_name":"stdout","time":2058.728486455,"data":"  -- HD feature config: k30 --\n"}
+,{"stream_name":"stdout","time":3760.514524749,"data":"    HD-CatBoost-Pro_k30              Acc= 59.09% F1=58.54% (1702s)\n"}
+,{"stream_name":"stdout","time":5062.142863569,"data":"    HD-LightGBM-Opt_k30              Acc= 57.95% F1=57.86% (1301s)\n"}
+,{"stream_name":"stdout","time":6499.933831183,"data":"    HD-XGBoost-Ultra_k30             Acc= 55.68% F1=55.80% (1438s)\n"}
+,{"stream_name":"stdout","time":8698.657971073,"data":"    HD-HistGradBoost_k30             Acc= 56.82% F1=57.22% (2198s)\n"}
+,{"stream_name":"stdout","time":8698.949079016,"data":"\n"}
+,{"stream_name":"stdout","time":8698.949131614,"data":"  -- HD feature config: pca20 --\n"}
+,{"stream_name":"stdout","time":10461.091609892,"data":"    HD-CatBoost-Pro_pca20            Acc= 59.09% F1=57.82% (1762s)\n"}
+,{"stream_name":"stdout","time":11799.187788566,"data":"    HD-LightGBM-Opt_pca20            Acc= 52.27% F1=51.50% (1338s)\n"}
+,{"stream_name":"stdout","time":13280.32660667,"data":"    HD-XGBoost-Ultra_pca20           Acc= 54.55% F1=54.35% (1481s)\n"}
+,{"stream_name":"stdout","time":15394.136209368,"data":"    HD-HistGradBoost_pca20           Acc= 55.68% F1=54.71% (2114s)\n"}
+,{"stream_name":"stdout","time":15394.415516327,"data":"\n"}
+,{"stream_name":"stdout","time":15394.415554867,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":15394.415560898,"data":"  CMP BRANCH\n"}
+,{"stream_name":"stdout","time":15394.415567541,"data":"  2 feature configs x 5 models\n"}
+,{"stream_name":"stdout","time":15394.415571867,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":15394.415575235,"data":"\n"}
+,{"stream_name":"stdout","time":15394.415578288,"data":"  -- CMP feature config: raw --\n"}
+,{"stream_name":"stdout","time":15972.522664615,"data":"    CMP-CatBoost-Deep_raw            Acc= 59.09% F1=58.65% (578s)\n"}
+,{"stream_name":"stdout","time":17631.131536101,"data":"    CMP-LightGBM-Opt_raw             Acc= 56.82% F1=56.40% (1658s)\n"}
+,{"stream_name":"stdout","time":20661.346890466,"data":"    CMP-XGBoost-Ultra_raw            Acc= 61.36% F1=60.71% (3030s)\n"}
+,{"stream_name":"stdout","time":24653.639028815,"data":"    CMP-HistGradBoost_raw            Acc= 64.77% F1=64.26% (3992s)\n"}
+,{"stream_name":"stdout","time":24826.889334266,"data":"    CMP-SVM-RBF_raw                  Acc= 62.50% F1=61.41% (173s)\n"}
+,{"stream_name":"stdout","time":24827.175233458,"data":"\n"}
+,{"stream_name":"stdout","time":24827.175284532,"data":"  -- CMP feature config: pca12 --\n"}
+,{"stream_name":"stdout","time":25258.22205335,"data":"    CMP-CatBoost-Deep_pca12          Acc= 61.36% F1=61.30% (431s)\n"}
+,{"stream_name":"stdout","time":25513.707544223,"data":"    CMP-LightGBM-Opt_pca12           Acc= 50.00% F1=49.90% (255s)\n"}
+,{"stream_name":"stdout","time":25788.295795633,"data":"    CMP-XGBoost-Ultra_pca12          Acc= 53.41% F1=53.69% (274s)\n"}
+,{"stream_name":"stdout","time":26333.364164855,"data":"    CMP-HistGradBoost_pca12          Acc= 56.82% F1=56.63% (545s)\n"}
+,{"stream_name":"stdout","time":26412.514822446,"data":"    CMP-SVM-RBF_pca12                Acc= 53.41% F1=53.23% (79s)\n"}
+,{"stream_name":"stdout","time":26412.795078301,"data":"\n"}
+,{"stream_name":"stdout","time":26412.795113907,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":26412.795121126,"data":"  PURE RIEMANNIAN BRANCH\n"}
+,{"stream_name":"stdout","time":26412.795126571,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":26462.476279836,"data":"\n"}
+,{"stream_name":"stdout","time":26462.476338309,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":26462.47634527,"data":"  RM BRANCH\n"}
+,{"stream_name":"stdout","time":26462.476350952,"data":"  1 feature configs x 3 models\n"}
+,{"stream_name":"stdout","time":26462.476356607,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":26462.47636312,"data":"\n"}
+,{"stream_name":"stdout","time":26462.476368378,"data":"  -- RM feature config: raw --\n"}
+,{"stream_name":"stdout","time":26766.641833703,"data":"    RM-CatBoost-Riemann_raw          Acc= 44.32% F1=43.39% (304s)\n"}
+,{"stream_name":"stdout","time":27568.054078753,"data":"    RM-XGBoost-Riemann_raw           Acc= 53.41% F1=52.16% (801s)\n"}
+,{"stream_name":"stdout","time":27626.740885941,"data":"    RM-SVM-Linear_raw                Acc= 53.41% F1=52.48% (58s)\n"}
+,{"stream_name":"stdout","time":27627.031503372,"data":"\n"}
+,{"stream_name":"stdout","time":27627.031548294,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":27627.031554921,"data":"  SPECIALIST MODELS\n"}
+,{"stream_name":"stdout","time":27627.031559599,"data":"  One-vs-rest + pairwise experts on compact biomarkers\n"}
+,{"stream_name":"stdout","time":27627.0315642,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":27707.599177015,"data":"    CMP-OVR                          Acc= 57.95% F1=58.08%\n"}
+,{"stream_name":"stdout","time":27707.601866152,"data":"    CMP-Pairwise                     Acc= 57.95% F1=58.18%\n"}
+,{"stream_name":"stdout","time":27707.604571694,"data":"    CMP-SpecialistBlend              Acc= 59.09% F1=59.29%\n"}
+,{"stream_name":"stdout","time":27707.604635892,"data":"\n"}
+,{"stream_name":"stdout","time":27707.604642106,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":27707.604649483,"data":"  ENSEMBLE COMBINATIONS (LOOCV probability averaging)\n"}
+,{"stream_name":"stdout","time":27707.604782886,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":27707.605120826,"data":"  Using top 8 models for ensembles\n"}
+,{"stream_name":"stdout","time":27707.605159092,"data":"    CMP-HistGradBoost_raw: 64.8%\n"}
+,{"stream_name":"stdout","time":27707.605220188,"data":"    CMP-SVM-RBF_raw: 62.5%\n"}
+,{"stream_name":"stdout","time":27707.605250846,"data":"    CMP-XGBoost-Ultra_raw: 61.4%\n"}
+,{"stream_name":"stdout","time":27707.605302537,"data":"    CMP-CatBoost-Deep_pca12: 61.4%\n"}
+,{"stream_name":"stdout","time":27707.605341682,"data":"    HD-CatBoost-Pro_k30: 59.1%\n"}
+,{"stream_name":"stdout","time":27707.605432781,"data":"    HD-CatBoost-Pro_pca20: 59.1%\n"}
+,{"stream_name":"stdout","time":27707.605486527,"data":"    CMP-CatBoost-Deep_raw: 59.1%\n"}
+,{"stream_name":"stdout","time":27707.605512704,"data":"    CMP-SpecialistBlend: 59.1%\n"}
+,{"stream_name":"stdout","time":27707.685552515,"data":"\n"}
+,{"stream_name":"stdout","time":27707.685654126,"data":"  *** BEST ENSEMBLE: CMP-HistGradBoost_raw+CMP-SVM-RBF_raw+HD-CatBoost-Pro_k30+HD-CatBoost-Pro_pca20\n"}
+,{"stream_name":"stdout","time":27707.685710696,"data":"  *** Accuracy: 68.18%  F1: 67.32%\n"}
+,{"stream_name":"stdout","time":27707.68596664,"data":"\n"}
+,{"stream_name":"stdout","time":27707.685980889,"data":"  --- Optuna Ensemble Weight Optimization ---\n"}
+,{"stream_name":"stdout","time":27710.309084324,"data":"    Optuna best: Acc=56.82% F1=55.73%\n"}
+,{"stream_name":"stdout","time":27710.309121832,"data":"      CMP-SVM-RBF_raw: w=0.163\n"}
+,{"stream_name":"stdout","time":27710.309127758,"data":"      CMP-CatBoost-Deep_pca12: w=0.057\n"}
+,{"stream_name":"stdout","time":27710.309134025,"data":"      HD-CatBoost-Pro_k30: w=0.418\n"}
+,{"stream_name":"stdout","time":27710.309140567,"data":"      HD-CatBoost-Pro_pca20: w=0.070\n"}
+,{"stream_name":"stdout","time":27710.309144998,"data":"      CMP-SpecialistBlend: w=0.225\n"}
+,{"stream_name":"stdout","time":27710.309150351,"data":"\n"}
+,{"stream_name":"stdout","time":27710.309155535,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":27710.3091611,"data":"  STACKED GENERALIZATION (Level-2 meta-learner)\n"}
+,{"stream_name":"stdout","time":27710.309166335,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28034.517058504,"data":"    Stack-RF(basic)                  Acc= 54.55% F1=52.71%\n"}
+,{"stream_name":"stdout","time":28035.387867021,"data":"    Stack-LR(basic)                  Acc= 50.00% F1=50.04%\n"}
+,{"stream_name":"stdout","time":28054.24324561,"data":"    Stack-XGB(basic)                 Acc= 44.32% F1=44.21%\n"}
+,{"stream_name":"stdout","time":28375.298433453,"data":"    Stack-RF(rich)                   Acc= 51.14% F1=49.43%\n"}
+,{"stream_name":"stdout","time":28376.276380349,"data":"    Stack-LR(rich)                   Acc= 44.32% F1=44.20%\n"}
+,{"stream_name":"stdout","time":28397.081852912,"data":"    Stack-XGB(rich)                  Acc= 45.45% F1=44.81%\n"}
+,{"stream_name":"stdout","time":28397.123544358,"data":"\n"}
+,{"stream_name":"stdout","time":28397.123569139,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28397.123573244,"data":"  NOVEL BIOMARKER: NSDI\n"}
+,{"stream_name":"stdout","time":28397.12357729,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28397.595442707,"data":"  ANOVA: F=14.986, p=2.66e-06\n"}
+,{"stream_name":"stdout","time":28397.596390404,"data":"  AD vs CN: U=887.0, p=7.54e-07\n"}
+,{"stream_name":"stdout","time":28397.606373169,"data":"  NSDI alone acc: 56.76%\n"}
+,{"stream_name":"stdout","time":28397.606401476,"data":"\n"}
+,{"stream_name":"stdout","time":28397.606407133,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28397.606412741,"data":"  FINAL RESULTS (sorted by accuracy, LOOCV)\n"}
+,{"stream_name":"stdout","time":28397.606418017,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28397.606422496,"data":"  Model                                                Accuracy        F1\n"}
+,{"stream_name":"stdout","time":28397.606428516,"data":"  ----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":28397.606433539,"data":"  BestEnsemble                                        68.18%     67.32%\n"}
+,{"stream_name":"stdout","time":28397.606438887,"data":"  CMP-HistGradBoost_raw                               64.77%     64.26%\n"}
+,{"stream_name":"stdout","time":28397.606444047,"data":"  CMP-SVM-RBF_raw                                     62.50%     61.41%\n"}
+,{"stream_name":"stdout","time":28397.606449546,"data":"  CMP-XGBoost-Ultra_raw                               61.36%     60.71%\n"}
+,{"stream_name":"stdout","time":28397.606461597,"data":"  CMP-CatBoost-Deep_pca12                             61.36%     61.30%\n"}
+,{"stream_name":"stdout","time":28397.60646673,"data":"  HD-CatBoost-Pro_k30                                 59.09%     58.54%\n"}
+,{"stream_name":"stdout","time":28397.606477399,"data":"  HD-CatBoost-Pro_pca20                               59.09%     57.82%\n"}
+,{"stream_name":"stdout","time":28397.606482942,"data":"  CMP-CatBoost-Deep_raw                               59.09%     58.65%\n"}
+,{"stream_name":"stdout","time":28397.606487457,"data":"  CMP-SpecialistBlend                                 59.09%     59.29%\n"}
+,{"stream_name":"stdout","time":28397.606491934,"data":"  HD-LightGBM-Opt_k30                                 57.95%     57.86%\n"}
+,{"stream_name":"stdout","time":28397.606496464,"data":"  CMP-OVR                                             57.95%     58.08%\n"}
+,{"stream_name":"stdout","time":28397.606502554,"data":"  CMP-Pairwise                                        57.95%     58.18%\n"}
+,{"stream_name":"stdout","time":28397.606557891,"data":"  HD-HistGradBoost_k30                                56.82%     57.22%\n"}
+,{"stream_name":"stdout","time":28397.606583332,"data":"  CMP-LightGBM-Opt_raw                                56.82%     56.40%\n"}
+,{"stream_name":"stdout","time":28397.606588557,"data":"  CMP-HistGradBoost_pca12                             56.82%     56.63%\n"}
+,{"stream_name":"stdout","time":28397.606592559,"data":"  Optuna-Ens                                          56.82%     55.73%\n"}
+,{"stream_name":"stdout","time":28397.606596544,"data":"  HD-XGBoost-Ultra_k30                                55.68%     55.80%\n"}
+,{"stream_name":"stdout","time":28397.606600614,"data":"  HD-HistGradBoost_pca20                              55.68%     54.71%\n"}
+,{"stream_name":"stdout","time":28397.606604754,"data":"  HD-XGBoost-Ultra_pca20                              54.55%     54.35%\n"}
+,{"stream_name":"stdout","time":28397.606608486,"data":"  Stack-RF(basic)                                     54.55%     52.71%\n"}
+,{"stream_name":"stdout","time":28397.606612547,"data":"  CMP-XGBoost-Ultra_pca12                             53.41%     53.69%\n"}
+,{"stream_name":"stdout","time":28397.606616819,"data":"  CMP-SVM-RBF_pca12                                   53.41%     53.23%\n"}
+,{"stream_name":"stdout","time":28397.606620297,"data":"  RM-XGBoost-Riemann_raw                              53.41%     52.16%\n"}
+,{"stream_name":"stdout","time":28397.606623672,"data":"  RM-SVM-Linear_raw                                   53.41%     52.48%\n"}
+,{"stream_name":"stdout","time":28397.606628969,"data":"  HD-LightGBM-Opt_pca20                               52.27%     51.50%\n"}
+,{"stream_name":"stdout","time":28397.606633044,"data":"  Stack-RF(rich)                                      51.14%     49.43%\n"}
+,{"stream_name":"stdout","time":28397.606637147,"data":"  CMP-LightGBM-Opt_pca12                              50.00%     49.90%\n"}
+,{"stream_name":"stdout","time":28397.606641339,"data":"  Stack-LR(basic)                                     50.00%     50.04%\n"}
+,{"stream_name":"stdout","time":28397.606645047,"data":"  Stack-XGB(rich)                                     45.45%     44.81%\n"}
+,{"stream_name":"stdout","time":28397.606651516,"data":"  RM-CatBoost-Riemann_raw                             44.32%     43.39%\n"}
+,{"stream_name":"stdout","time":28397.606655756,"data":"  Stack-XGB(basic)                                    44.32%     44.21%\n"}
+,{"stream_name":"stdout","time":28397.606659769,"data":"  Stack-LR(rich)                                      44.32%     44.20%\n"}
+,{"stream_name":"stdout","time":28397.606663719,"data":"\n"}
+,{"stream_name":"stdout","time":28397.606667559,"data":"  TOP-10 MODELS:\n"}
+,{"stream_name":"stdout","time":28397.606671491,"data":"   1. BestEnsemble: 68.18%\n"}
+,{"stream_name":"stdout","time":28397.609440901,"data":"      CM: [[27, 3, 6], [8, 10, 5], [3, 3, 23]]\n"}
+,{"stream_name":"stdout","time":28397.609451575,"data":"   2. CMP-HistGradBoost_raw: 64.77%\n"}
+,{"stream_name":"stdout","time":28397.610207523,"data":"      CM: [[26, 4, 6], [9, 10, 4], [3, 5, 21]]\n"}
+,{"stream_name":"stdout","time":28397.610218593,"data":"   3. CMP-SVM-RBF_raw: 62.50%\n"}
+,{"stream_name":"stdout","time":28397.610939082,"data":"      CM: [[26, 4, 6], [9, 8, 6], [4, 4, 21]]\n"}
+,{"stream_name":"stdout","time":28397.610948108,"data":"   4. CMP-XGBoost-Ultra_raw: 61.36%\n"}
+,{"stream_name":"stdout","time":28397.611642913,"data":"      CM: [[26, 3, 7], [9, 9, 5], [4, 6, 19]]\n"}
+,{"stream_name":"stdout","time":28397.611648602,"data":"   5. CMP-CatBoost-Deep_pca12: 61.36%\n"}
+,{"stream_name":"stdout","time":28397.612367653,"data":"      CM: [[24, 4, 8], [6, 12, 5], [6, 5, 18]]\n"}
+,{"stream_name":"stdout","time":28397.612377932,"data":"   6. HD-CatBoost-Pro_k30: 59.09%\n"}
+,{"stream_name":"stdout","time":28397.61314143,"data":"      CM: [[24, 4, 8], [9, 8, 6], [2, 7, 20]]\n"}
+,{"stream_name":"stdout","time":28397.61316125,"data":"   7. HD-CatBoost-Pro_pca20: 59.09%\n"}
+,{"stream_name":"stdout","time":28397.613798089,"data":"      CM: [[24, 5, 7], [8, 7, 8], [5, 3, 21]]\n"}
+,{"stream_name":"stdout","time":28397.613807333,"data":"   8. CMP-CatBoost-Deep_raw: 59.09%\n"}
+,{"stream_name":"stdout","time":28397.614447682,"data":"      CM: [[22, 6, 8], [8, 9, 6], [3, 5, 21]]\n"}
+,{"stream_name":"stdout","time":28397.614453864,"data":"   9. CMP-SpecialistBlend: 59.09%\n"}
+,{"stream_name":"stdout","time":28397.615153819,"data":"      CM: [[21, 7, 8], [5, 13, 5], [5, 6, 18]]\n"}
+,{"stream_name":"stdout","time":28397.615163404,"data":"  10. HD-LightGBM-Opt_k30: 57.95%\n"}
+,{"stream_name":"stdout","time":28397.615795439,"data":"      CM: [[21, 6, 9], [7, 10, 6], [3, 6, 20]]\n"}
+,{"stream_name":"stdout","time":28397.6158039,"data":"\n"}
+,{"stream_name":"stdout","time":28397.615807386,"data":"  *** OVERALL BEST: BestEnsemble\n"}
+,{"stream_name":"stdout","time":28397.615810459,"data":"  *** Accuracy: 68.18%\n"}
+,{"stream_name":"stdout","time":28397.615813965,"data":"  *** F1 Score: 67.32%\n"}
+,{"stream_name":"stdout","time":28397.615818936,"data":"\n"}
+,{"stream_name":"stdout","time":28397.615822346,"data":"  Classification Report:\n"}
+,{"stream_name":"stdout","time":28397.621309474,"data":"              precision    recall  f1-score   support\n"}
+,{"stream_name":"stdout","time":28397.621326554,"data":"\n"}
+,{"stream_name":"stdout","time":28397.621331243,"data":"          AD       0.71      0.75      0.73        36\n"}
+,{"stream_name":"stdout","time":28397.621335145,"data":"         FTD       0.62      0.43      0.51        23\n"}
+,{"stream_name":"stdout","time":28397.62133838,"data":"          CN       0.68      0.79      0.73        29\n"}
+,{"stream_name":"stdout","time":28397.62134175,"data":"\n"}
+,{"stream_name":"stdout","time":28397.621345172,"data":"    accuracy                           0.68        88\n"}
+,{"stream_name":"stdout","time":28397.6213492,"data":"   macro avg       0.67      0.66      0.66        88\n"}
+,{"stream_name":"stdout","time":28397.62135294,"data":"weighted avg       0.68      0.68      0.67        88\n"}
+,{"stream_name":"stdout","time":28397.62135691,"data":"\n"}
+,{"stream_name":"stdout","time":28398.163865577,"data":"\n"}
+,{"stream_name":"stdout","time":28398.163892434,"data":"  Results saved to /kaggle/working/results_mega\n"}
+,{"stream_name":"stdout","time":28398.16389719,"data":"  Total time: 472.4 min\n"}
+,{"stream_name":"stdout","time":28398.163901057,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":28398.163906556,"data":"  DONE!\n"}
+,{"stream_name":"stderr","time":28401.940423935,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28401.94045039,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28402.13906012,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28402.139092401,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":28402.671795466,"data":"/usr/local/lib/python3.12/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":28402.671865048,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":28402.705959142,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28404.048794975,"data":"[NbConvertApp] Writing 933822 bytes to __results__.html\n"}
+]

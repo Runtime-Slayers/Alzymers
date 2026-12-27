@@ -1,0 +1,136 @@
+[{"stream_name":"stdout","time":2.350916296,"data":"  [pip] skip mne (already present)\n"}
+,{"stream_name":"stdout","time":7.634790776,"data":"  [pip] antropy OK\n"}
+,{"stream_name":"stdout","time":10.659566984,"data":"  [pip] PyWavelets OK\n"}
+,{"stream_name":"stdout","time":12.012776886,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.6/84.6 kB 6.2 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":14.23304781,"data":"  [pip] pygam OK\n"}
+,{"stream_name":"stdout","time":17.309101051,"data":"  [pip] imbalanced-learn OK\n"}
+,{"stream_name":"stdout","time":18.70974058,"data":"   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 132.3/132.3 kB 9.9 MB/s eta 0:00:00\n"}
+,{"stream_name":"stdout","time":20.831014719,"data":"  [pip] pyriemann OK\n"}
+,{"stream_name":"stderr","time":36.879932566,"data":"2026-03-31 05:42:44.134416: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.065702002,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":37.065745199,"data":"E0000 00:00:1774935764.320186       7 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.123333909,"data":"E0000 00:00:1774935764.377901       7 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n"}
+,{"stream_name":"stderr","time":37.559644339,"data":"W0000 00:00:1774935764.814184       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.559681628,"data":"W0000 00:00:1774935764.814240       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.559687756,"data":"W0000 00:00:1774935764.814246       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stderr","time":37.559693002,"data":"W0000 00:00:1774935764.814250       7 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.\n"}
+,{"stream_name":"stdout","time":54.878860899,"data":"[GPU] TF sees 1 GPU(s)\n"}
+,{"stream_name":"stdout","time":54.879366473,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":54.87937827,"data":"  MEGA PIPELINE v3.0 - 20+ Models + Ensembles + Federated Learning\n"}
+,{"stream_name":"stdout","time":54.879384471,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":54.879452674,"data":"\n"}
+,{"stream_name":"stdout","time":54.879468608,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":54.879473876,"data":"  MEGA PIPELINE v13 - HYBRID SUBJECT-LEVEL\n"}
+,{"stream_name":"stdout","time":54.879478388,"data":"  High-dim stats + compact biomarkers + specialists + ensembles\n"}
+,{"stream_name":"stdout","time":54.879483209,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":54.879489319,"data":"\n"}
+,{"stream_name":"stdout","time":54.879504116,"data":"[DL] Downloading OpenNeuro ds004504 ...\n"}
+,{"stream_name":"stdout","time":55.556965289,"data":"  Downloading 88 files ...\n"}
+,{"stream_name":"stdout","time":96.794098186,"data":"  Done: 88/88\n"}
+,{"stream_name":"stdout","time":96.796368505,"data":"[LOAD] 88 subjects in participants.tsv\n"}
+,{"stream_name":"stdout","time":174.425346553,"data":"[LOAD] 88 subjects loaded\n"}
+,{"stream_name":"stdout","time":182.808830325,"data":"[PREP] 10560 epochs | AD=4320 FTD=2760 CN=3480\n"}
+,{"stream_name":"stdout","time":183.488982167,"data":"[FEAT] 1134 features/epoch, extracting 10560 epochs ...\n"}
+,{"stream_name":"stderr","time":183.495582178,"data":"[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.\n"}
+,{"stream_name":"stderr","time":191.549850827,"data":"[Parallel(n_jobs=2)]: Done  14 tasks      | elapsed:    8.1s\n"}
+,{"stream_name":"stderr","time":200.945726636,"data":"[Parallel(n_jobs=2)]: Done  68 tasks      | elapsed:   17.5s\n"}
+,{"stream_name":"stderr","time":216.604924135,"data":"[Parallel(n_jobs=2)]: Done 158 tasks      | elapsed:   33.1s\n"}
+,{"stream_name":"stderr","time":237.924726777,"data":"[Parallel(n_jobs=2)]: Done 284 tasks      | elapsed:   54.4s\n"}
+,{"stream_name":"stderr","time":265.658130192,"data":"[Parallel(n_jobs=2)]: Done 446 tasks      | elapsed:  1.4min\n"}
+,{"stream_name":"stderr","time":299.856908687,"data":"[Parallel(n_jobs=2)]: Done 644 tasks      | elapsed:  1.9min\n"}
+,{"stream_name":"stderr","time":339.750285464,"data":"[Parallel(n_jobs=2)]: Done 878 tasks      | elapsed:  2.6min\n"}
+,{"stream_name":"stderr","time":385.848218699,"data":"[Parallel(n_jobs=2)]: Done 1148 tasks      | elapsed:  3.4min\n"}
+,{"stream_name":"stderr","time":437.410237618,"data":"[Parallel(n_jobs=2)]: Done 1454 tasks      | elapsed:  4.2min\n"}
+,{"stream_name":"stderr","time":495.175003944,"data":"[Parallel(n_jobs=2)]: Done 1796 tasks      | elapsed:  5.2min\n"}
+,{"stream_name":"stderr","time":558.799381163,"data":"[Parallel(n_jobs=2)]: Done 2174 tasks      | elapsed:  6.3min\n"}
+,{"stream_name":"stderr","time":628.138673759,"data":"[Parallel(n_jobs=2)]: Done 2588 tasks      | elapsed:  7.4min\n"}
+,{"stream_name":"stderr","time":704.715831375,"data":"[Parallel(n_jobs=2)]: Done 3038 tasks      | elapsed:  8.7min\n"}
+,{"stream_name":"stderr","time":787.491641413,"data":"[Parallel(n_jobs=2)]: Done 3524 tasks      | elapsed: 10.1min\n"}
+,{"stream_name":"stderr","time":875.671304643,"data":"[Parallel(n_jobs=2)]: Done 4046 tasks      | elapsed: 11.5min\n"}
+,{"stream_name":"stderr","time":972.802758434,"data":"[Parallel(n_jobs=2)]: Done 4604 tasks      | elapsed: 13.2min\n"}
+,{"stream_name":"stderr","time":1076.502883884,"data":"[Parallel(n_jobs=2)]: Done 5198 tasks      | elapsed: 14.9min\n"}
+,{"stream_name":"stderr","time":1186.034766321,"data":"[Parallel(n_jobs=2)]: Done 5828 tasks      | elapsed: 16.7min\n"}
+,{"stream_name":"stderr","time":1305.194737616,"data":"[Parallel(n_jobs=2)]: Done 6494 tasks      | elapsed: 18.7min\n"}
+,{"stream_name":"stderr","time":1427.933133484,"data":"[Parallel(n_jobs=2)]: Done 7196 tasks      | elapsed: 20.7min\n"}
+,{"stream_name":"stderr","time":1555.639256783,"data":"[Parallel(n_jobs=2)]: Done 7934 tasks      | elapsed: 22.9min\n"}
+,{"stream_name":"stderr","time":1689.589587883,"data":"[Parallel(n_jobs=2)]: Done 8708 tasks      | elapsed: 25.1min\n"}
+,{"stream_name":"stderr","time":1829.245160989,"data":"[Parallel(n_jobs=2)]: Done 9518 tasks      | elapsed: 27.4min\n"}
+,{"stream_name":"stderr","time":1979.130011035,"data":"[Parallel(n_jobs=2)]: Done 10364 tasks      | elapsed: 29.9min\n"}
+,{"stream_name":"stderr","time":2014.121899816,"data":"[Parallel(n_jobs=2)]: Done 10560 out of 10560 | elapsed: 30.5min finished\n"}
+,{"stream_name":"stdout","time":2014.512229362,"data":"[FEAT] Done: (10560, 1134) in 1831s\n"}
+,{"stream_name":"stdout","time":2037.588212967,"data":"\n"}
+,{"stream_name":"stdout","time":2037.588276989,"data":"[SUBJ-AGG] Subject-level feature aggregation:\n"}
+,{"stream_name":"stdout","time":2037.588284766,"data":"  88 subjects x 11340 aggregated features\n"}
+,{"stream_name":"stdout","time":2037.588290204,"data":"  (1134 epoch-features x 10 statistical moments)\n"}
+,{"stream_name":"stdout","time":2037.588295621,"data":"  AD=36 FTD=23 CN=29\n"}
+,{"stream_name":"stdout","time":2052.639599854,"data":"[SUBJ-COMPACT] 88 subjects x 687 compact biomarkers\n"}
+,{"stream_name":"stdout","time":2052.639651291,"data":"\n"}
+,{"stream_name":"stdout","time":2052.639658306,"data":"  Total subjects: 88\n"}
+,{"stream_name":"stdout","time":2052.63966368,"data":"  High-dim features: 11340\n"}
+,{"stream_name":"stdout","time":2052.639669164,"data":"  Compact features:  687\n"}
+,{"stream_name":"stdout","time":2052.63967551,"data":"  AD=36 FTD=23 CN=29\n"}
+,{"stream_name":"stdout","time":2052.639981393,"data":"\n"}
+,{"stream_name":"stdout","time":2052.6399909,"data":"[AUGMENT] Precomputing 4 bootstrapped views for both branches...\n"}
+,{"stream_name":"stdout","time":2099.37369093,"data":"  88 subjects x 5 views = 440 vectors per branch\n"}
+,{"stream_name":"stdout","time":2099.373736277,"data":"  Training per fold: ~435 augmented samples\n"}
+,{"stream_name":"stdout","time":2099.373745241,"data":"  Augmentation precompute: 46.7s\n"}
+,{"stream_name":"stdout","time":2099.373751263,"data":"\n"}
+,{"stream_name":"stdout","time":2099.373756681,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2099.373762426,"data":"  HYBRID LOOCV EVALUATION\n"}
+,{"stream_name":"stdout","time":2099.373766975,"data":"  High branch: 8 runs\n"}
+,{"stream_name":"stdout","time":2099.373771428,"data":"  Compact branch: 8 runs\n"}
+,{"stream_name":"stdout","time":2099.373784832,"data":"  Specialist models: 3 runs\n"}
+,{"stream_name":"stdout","time":2099.373791648,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2099.373795028,"data":"\n"}
+,{"stream_name":"stdout","time":2099.373798128,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2099.373801164,"data":"  HD BRANCH\n"}
+,{"stream_name":"stdout","time":2099.373804142,"data":"  2 feature configs x 4 models\n"}
+,{"stream_name":"stdout","time":2099.37380717,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2099.373810332,"data":"\n"}
+,{"stream_name":"stdout","time":2099.373813316,"data":"  -- HD feature config: k30 --\n"}
+,{"stream_name":"stdout","time":2100.384625075,"data":"\n"}
+,{"stream_name":"stdout","time":2100.384667887,"data":"======================================================================\n"}
+,{"stream_name":"stdout","time":2100.384674741,"data":"  FATAL ERROR: Found input variables with inconsistent numbers of samples: [4935, 435]\n"}
+,{"stream_name":"stdout","time":2100.384680053,"data":"======================================================================\n"}
+,{"stream_name":"stderr","time":2100.390133467,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2100.390727442,"data":"  File \"/kaggle/src/script.py\", line 2498, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2100.390749067,"data":"    main()\n"}
+,{"stream_name":"stderr","time":2100.390774214,"data":"  File \"/kaggle/src/script.py\", line 2198, in main\n"}
+,{"stream_name":"stderr","time":2100.390778987,"data":"    run_branch('HD', X_high, high_views, high_models, high_feat_configs, {'XGBoost-Opt'})\n"}
+,{"stream_name":"stderr","time":2100.390782712,"data":"  File \"/kaggle/src/script.py\", line 2114, in run_branch\n"}
+,{"stream_name":"stderr","time":2100.39078677,"data":"    Xtr_p, Xte_p = fold_preprocess(Xtr_aug, Xte, ytr_aug, **fc_params)\n"}
+,{"stream_name":"stderr","time":2100.390790981,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390794948,"data":"  File \"/kaggle/src/script.py\", line 2049, in fold_preprocess\n"}
+,{"stream_name":"stderr","time":2100.390798525,"data":"    Xtr = sel.fit_transform(Xtr, ytr_aug)\n"}
+,{"stream_name":"stderr","time":2100.390801952,"data":"          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390805298,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/utils/_set_output.py\", line 319, in wrapped\n"}
+,{"stream_name":"stderr","time":2100.390808876,"data":"    data_to_wrap = f(self, X, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2100.390812287,"data":"                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.39081564,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/base.py\", line 921, in fit_transform\n"}
+,{"stream_name":"stderr","time":2100.390820895,"data":"    return self.fit(X, y, **fit_params).transform(X)\n"}
+,{"stream_name":"stderr","time":2100.390823881,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390826207,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/base.py\", line 1389, in wrapper\n"}
+,{"stream_name":"stderr","time":2100.390828576,"data":"    return fit_method(estimator, *args, **kwargs)\n"}
+,{"stream_name":"stderr","time":2100.390830802,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390833185,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/feature_selection/_univariate_selection.py\", line 564, in fit\n"}
+,{"stream_name":"stderr","time":2100.390835769,"data":"    X, y = validate_data(\n"}
+,{"stream_name":"stderr","time":2100.390837968,"data":"           ^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390840245,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/utils/validation.py\", line 2961, in validate_data\n"}
+,{"stream_name":"stderr","time":2100.390842635,"data":"    X, y = check_X_y(X, y, **check_params)\n"}
+,{"stream_name":"stderr","time":2100.390844818,"data":"           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":2100.390847067,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/utils/validation.py\", line 1389, in check_X_y\n"}
+,{"stream_name":"stderr","time":2100.390849465,"data":"    check_consistent_length(X, y)\n"}
+,{"stream_name":"stderr","time":2100.390851727,"data":"  File \"/usr/local/lib/python3.12/dist-packages/sklearn/utils/validation.py\", line 475, in check_consistent_length\n"}
+,{"stream_name":"stderr","time":2100.390854112,"data":"    raise ValueError(\n"}
+,{"stream_name":"stderr","time":2100.390856307,"data":"ValueError: Found input variables with inconsistent numbers of samples: [4935, 435]\n"}
+,{"stream_name":"stdout","time":2100.391071495,"data":"\n"}
+,{"stream_name":"stdout","time":2100.391078123,"data":"[PARTIAL RESULTS SAVED]\n"}
+,{"stream_name":"stderr","time":2104.764579179,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2104.764617896,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2104.962867555,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2104.962892106,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2105.509994753,"data":"/usr/local/lib/python3.12/dist-packages/traitlets/traitlets.py:2915: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":2105.510035173,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":2105.539767502,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2106.934042032,"data":"[NbConvertApp] Writing 929282 bytes to __results__.html\n"}
+]

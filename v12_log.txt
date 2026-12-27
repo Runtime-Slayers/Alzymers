@@ -1,0 +1,309 @@
+  [pip] mne OK
+  [pip] antropy OK
+  [pip] PyWavelets OK
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.6/84.6 kB 4.5 MB/s eta 0:00:00
+  [pip] pygam OK
+  [pip] imbalanced-learn OK
+[GPU] TF sees 1 GPU(s)
+======================================================================
+  MEGA PIPELINE v3.0 - 20+ Models + Ensembles + Federated Learning
+======================================================================
+
+======================================================================
+  MEGA PIPELINE v12 â€” AUGMENTED SUBJECT-LEVEL
+  Bootstrap epoch subsampling Ã— SMOTE Ã— multi-model LOOCV
+======================================================================
+
+[DL] Downloading OpenNeuro ds004504 ...
+  Downloading 88 files ...
+  Done: 88/88
+[LOAD] 88 subjects in participants.tsv
+[LOAD] 88 subjects loaded
+[PREP] 10560 epochs | AD=4320 FTD=2760 CN=3480
+[FEAT] 1134 features/epoch, extracting 10560 epochs ...
+[FEAT] Done: (10560, 1134) in 1738s
+
+[SUBJ-AGG] Subject-level feature aggregation:
+  88 subjects x 11340 aggregated features
+  (1134 epoch-features x 10 statistical moments)
+  AD=36 FTD=23 CN=29
+
+  Total subjects: 88
+  AD=36 FTD=23 CN=29
+
+[AUGMENT] Precomputing 10 bootstrapped views per subject...
+  88 subjects Ã— 11 views = 968 total vectors
+  Training per fold: ~957 augmented samples
+  Augmentation precompute: 7.2s
+
+======================================================================
+  AUGMENTED LOOCV EVALUATION
+  5 feat configs Ã— 11 models = 55 runs
+  Each fold: 957 augmented training samples + SMOTE
+======================================================================
+
+  â”€â”€ Feature config: k30 â”€â”€
+    RF_k30                         Acc= 63.64% F1=63.18% (653s)
+    ExtraTrees_k30                 Acc= 60.23% F1=59.78% (350s)
+    XGBoost_k30                    Acc= 59.09% F1=59.09% (131s)
+    LightGBM_k30                   Acc= 62.50% F1=62.26% (64s)
+    CatBoost_k30                   Acc= 56.82% F1=56.96% (109s)
+    SVM-RBF_k30                    Acc= 60.23% F1=59.50% (29s)
+    SVM-Poly_k30                   Acc= 40.91% F1=40.39% (36s)
+    LogReg-L1_k30                  Acc= 56.82% F1=57.00% (29s)
+    LogReg-L2_k30                  Acc= 59.09% F1=58.62% (22s)
+    GradBoost_k30                  Acc= 59.09% F1=59.10% (282s)
+    KNN-5_k30                      Acc= 64.77% F1=65.34% (18s)
+
+  â”€â”€ Feature config: k50 â”€â”€
+    RF_k50                         Acc= 54.55% F1=53.91% (713s)
+    ExtraTrees_k50                 Acc= 56.82% F1=55.50% (365s)
+    XGBoost_k50                    Acc= 54.55% F1=54.44% (178s)
+    LightGBM_k50                   Acc= 57.95% F1=57.80% (74s)
+    CatBoost_k50                   Acc= 50.00% F1=50.54% (147s)
+    SVM-RBF_k50                    Acc= 60.23% F1=59.34% (30s)
+    SVM-Poly_k50                   Acc= 42.05% F1=41.81% (36s)
+    LogReg-L1_k50                  Acc= 57.95% F1=57.77% (69s)
+    LogReg-L2_k50                  Acc= 64.77% F1=63.81% (24s)
+    GradBoost_k50                  Acc= 55.68% F1=55.79% (351s)
+    KNN-5_k50                      Acc= 59.09% F1=59.34% (19s)
+
+  â”€â”€ Feature config: k80 â”€â”€
+    RF_k80                         Acc= 57.95% F1=56.53% (768s)
+    ExtraTrees_k80                 Acc= 56.82% F1=54.95% (372s)
+    XGBoost_k80                    Acc= 57.95% F1=56.63% (238s)
+    LightGBM_k80                   Acc= 56.82% F1=56.08% (92s)
+    CatBoost_k80                   Acc= 52.27% F1=51.65% (201s)
+    SVM-RBF_k80                    Acc= 60.23% F1=57.76% (30s)
+    SVM-Poly_k80                   Acc= 45.45% F1=44.61% (36s)
+    LogReg-L1_k80                  Acc= 62.50% F1=61.66% (161s)
+    LogReg-L2_k80                  Acc= 60.23% F1=59.52% (25s)
+    GradBoost_k80                  Acc= 54.55% F1=53.45% (383s)
+    KNN-5_k80                      Acc= 59.09% F1=59.59% (18s)
+
+  â”€â”€ Feature config: pca20 â”€â”€
+    RF_pca20                       Acc= 56.82% F1=50.56% (757s)
+    ExtraTrees_pca20               Acc= 60.23% F1=54.43% (447s)
+    XGBoost_pca20                  Acc= 60.23% F1=57.65% (186s)
+    LightGBM_pca20                 Acc= 59.09% F1=55.92% (132s)
+    CatBoost_pca20                 Acc= 60.23% F1=58.30% (172s)
+    SVM-RBF_pca20                  Acc= 63.64% F1=62.27% (106s)
+    SVM-Poly_pca20                 Acc= 43.18% F1=42.85% (104s)
+    LogReg-L1_pca20                Acc= 56.82% F1=56.13% (177s)
+    LogReg-L2_pca20                Acc= 56.82% F1=56.13% (96s)
+    GradBoost_pca20                Acc= 64.77% F1=62.80% (354s)
+    KNN-5_pca20                    Acc= 54.55% F1=53.61% (98s)
+
+  â”€â”€ Feature config: pca30 â”€â”€
+    RF_pca30                       Acc= 57.95% F1=52.66% (776s)
+    ExtraTrees_pca30               Acc= 62.50% F1=57.31% (463s)
+    XGBoost_pca30                  Acc= 59.09% F1=56.52% (238s)
+    LightGBM_pca30                 Acc= 59.09% F1=56.75% (158s)
+    CatBoost_pca30                 Acc= 60.23% F1=59.10% (210s)
+    SVM-RBF_pca30                  Acc= 57.95% F1=56.21% (126s)
+    SVM-Poly_pca30                 Acc= 37.50% F1=36.87% (125s)
+    LogReg-L1_pca30                Acc= 60.23% F1=59.01% (329s)
+    LogReg-L2_pca30                Acc= 57.95% F1=57.62% (113s)
+    GradBoost_pca30                Acc= 60.23% F1=58.43% (395s)
+    KNN-5_pca30                    Acc= 55.68% F1=55.40% (110s)
+
+======================================================================
+  HIERARCHICAL CLASSIFICATION (augmented)
+  Step 1: CN vs Disease | Step 2: AD vs FTD
+======================================================================
+    Hier-RF_k50                    Acc= 55.68% F1=54.31%
+    Hier-ExtraTrees_k50            Acc= 57.95% F1=57.01%
+    Hier-XGBoost_k50               Acc= 55.68% F1=55.84%
+    Hier-SVM-RBF_k50               Acc= 61.36% F1=60.95%
+    Hier-RF_pca20                  Acc= 60.23% F1=58.15%
+    Hier-ExtraTrees_pca20          Acc= 53.41% F1=48.22%
+    Hier-XGBoost_pca20             Acc= 63.64% F1=61.15%
+    Hier-SVM-RBF_pca20             Acc= 59.09% F1=58.43%
+
+======================================================================
+  ENSEMBLE COMBINATIONS (LOOCV probability averaging)
+======================================================================
+  Using top 15 models for ensembles
+    KNN-5_k30: 64.8%
+    LogReg-L2_k50: 64.8%
+    GradBoost_pca20: 64.8%
+    RF_k30: 63.6%
+    SVM-RBF_pca20: 63.6%
+    Hier-XGBoost_pca20: 63.6%
+    LightGBM_k30: 62.5%
+    LogReg-L1_k80: 62.5%
+    ExtraTrees_pca30: 62.5%
+    Hier-SVM-RBF_k50: 61.4%
+    ExtraTrees_k30: 60.2%
+    SVM-RBF_k30: 60.2%
+    SVM-RBF_k50: 60.2%
+    SVM-RBF_k80: 60.2%
+    LogReg-L2_k80: 60.2%
+
+  -- 2-way ensembles --
+
+  -- 3-way ensembles --
+
+  -- 4-way ensembles --
+
+  -- 5-way ensembles --
+
+  -- 6-way ensembles --
+
+  *** BEST ENSEMBLE: KNN-5_k30+SVM-RBF_pca20+ExtraTrees_pca30
+  *** Accuracy: 76.14%  F1: 75.07%
+
+  --- Optuna Ensemble Weight Optimization ---
+    Optuna best: Acc=77.27% F1=76.82%
+      KNN-5_k30: w=0.189
+      LogReg-L2_k50: w=0.144
+      GradBoost_pca20: w=0.025
+      RF_k30: w=0.187
+      SVM-RBF_pca20: w=0.143
+      Hier-XGBoost_pca20: w=0.086
+      LightGBM_k30: w=0.031
+      ExtraTrees_pca30: w=0.052
+      Hier-SVM-RBF_k50: w=0.131
+
+======================================================================
+  STACKED GENERALIZATION (Level-2 meta-learner)
+======================================================================
+  Meta-features: basic=45, rich=60
+  Source models: 15
+    Stack-RF(basic)                Acc= 63.64% F1=62.83%
+    Stack-LR(basic)                Acc= 57.95% F1=58.11%
+    Stack-SVM(basic)               Acc= 57.95% F1=57.70%
+    Stack-XGB(basic)               Acc= 63.64% F1=62.74%
+    Stack-RF(rich)                 Acc= 62.50% F1=60.87%
+    Stack-LR(rich)                 Acc= 55.68% F1=55.86%
+    Stack-SVM(rich)                Acc= 54.55% F1=53.79%
+    Stack-XGB(rich)                Acc= 60.23% F1=59.64%
+
+======================================================================
+  NOVEL BIOMARKER: NSDI
+======================================================================
+  ANOVA: F=14.986, p=2.66e-06
+  AD vs CN: U=887.0, p=7.54e-07
+  NSDI alone acc: 56.76%
+
+======================================================================
+  FINAL RESULTS (sorted by accuracy, LOOCV)
+======================================================================
+  Model                                                Accuracy        F1
+  ----------------------------------------------------------------------
+  Optuna-Ens                                          77.27%     76.82%
+  BestEnsemble                                        76.14%     75.07%
+  KNN-5_k30                                           64.77%     65.34%
+  LogReg-L2_k50                                       64.77%     63.81%
+  GradBoost_pca20                                     64.77%     62.80%
+  RF_k30                                              63.64%     63.18%
+  SVM-RBF_pca20                                       63.64%     62.27%
+  Hier-XGBoost_pca20                                  63.64%     61.15%
+  Stack-RF(basic)                                     63.64%     62.83%
+  Stack-XGB(basic)                                    63.64%     62.74%
+  LightGBM_k30                                        62.50%     62.26%
+  LogReg-L1_k80                                       62.50%     61.66%
+  ExtraTrees_pca30                                    62.50%     57.31%
+  Stack-RF(rich)                                      62.50%     60.87%
+  Hier-SVM-RBF_k50                                    61.36%     60.95%
+  ExtraTrees_k30                                      60.23%     59.78%
+  SVM-RBF_k30                                         60.23%     59.50%
+  SVM-RBF_k50                                         60.23%     59.34%
+  SVM-RBF_k80                                         60.23%     57.76%
+  LogReg-L2_k80                                       60.23%     59.52%
+  ExtraTrees_pca20                                    60.23%     54.43%
+  XGBoost_pca20                                       60.23%     57.65%
+  CatBoost_pca20                                      60.23%     58.30%
+  CatBoost_pca30                                      60.23%     59.10%
+  LogReg-L1_pca30                                     60.23%     59.01%
+  GradBoost_pca30                                     60.23%     58.43%
+  Hier-RF_pca20                                       60.23%     58.15%
+  Stack-XGB(rich)                                     60.23%     59.64%
+  XGBoost_k30                                         59.09%     59.09%
+  LogReg-L2_k30                                       59.09%     58.62%
+  GradBoost_k30                                       59.09%     59.10%
+  KNN-5_k50                                           59.09%     59.34%
+  KNN-5_k80                                           59.09%     59.59%
+  LightGBM_pca20                                      59.09%     55.92%
+  XGBoost_pca30                                       59.09%     56.52%
+  LightGBM_pca30                                      59.09%     56.75%
+  Hier-SVM-RBF_pca20                                  59.09%     58.43%
+  LightGBM_k50                                        57.95%     57.80%
+  LogReg-L1_k50                                       57.95%     57.77%
+  RF_k80                                              57.95%     56.53%
+  XGBoost_k80                                         57.95%     56.63%
+  RF_pca30                                            57.95%     52.66%
+  SVM-RBF_pca30                                       57.95%     56.21%
+  LogReg-L2_pca30                                     57.95%     57.62%
+  Hier-ExtraTrees_k50                                 57.95%     57.01%
+  Stack-LR(basic)                                     57.95%     58.11%
+  Stack-SVM(basic)                                    57.95%     57.70%
+  CatBoost_k30                                        56.82%     56.96%
+  LogReg-L1_k30                                       56.82%     57.00%
+  ExtraTrees_k50                                      56.82%     55.50%
+  ExtraTrees_k80                                      56.82%     54.95%
+  LightGBM_k80                                        56.82%     56.08%
+  RF_pca20                                            56.82%     50.56%
+  LogReg-L1_pca20                                     56.82%     56.13%
+  LogReg-L2_pca20                                     56.82%     56.13%
+  GradBoost_k50                                       55.68%     55.79%
+  KNN-5_pca30                                         55.68%     55.40%
+  Hier-RF_k50                                         55.68%     54.31%
+  Hier-XGBoost_k50                                    55.68%     55.84%
+  Stack-LR(rich)                                      55.68%     55.86%
+  RF_k50                                              54.55%     53.91%
+  XGBoost_k50                                         54.55%     54.44%
+  GradBoost_k80                                       54.55%     53.45%
+  KNN-5_pca20                                         54.55%     53.61%
+  Stack-SVM(rich)                                     54.55%     53.79%
+  Hier-ExtraTrees_pca20                               53.41%     48.22%
+  CatBoost_k80                                        52.27%     51.65%
+  CatBoost_k50                                        50.00%     50.54%
+  SVM-Poly_k80                                        45.45%     44.61%
+  SVM-Poly_pca20                                      43.18%     42.85%
+  SVM-Poly_k50                                        42.05%     41.81%
+  SVM-Poly_k30                                        40.91%     40.39%
+  SVM-Poly_pca30                                      37.50%     36.87%
+
+  TOP-10 MODELS:
+   1. Optuna-Ens: 77.27%
+      CM: [[30, 1, 5], [6, 13, 4], [4, 0, 25]]
+   2. BestEnsemble: 76.14%
+      CM: [[30, 1, 5], [7, 11, 5], [1, 2, 26]]
+   3. KNN-5_k30: 64.77%
+      CM: [[24, 10, 2], [6, 13, 4], [4, 5, 20]]
+   4. LogReg-L2_k50: 64.77%
+      CM: [[26, 5, 5], [8, 9, 6], [5, 2, 22]]
+   5. GradBoost_pca20: 64.77%
+      CM: [[25, 3, 8], [8, 7, 8], [2, 2, 25]]
+   6. RF_k30: 63.64%
+      CM: [[25, 7, 4], [8, 10, 5], [6, 2, 21]]
+   7. SVM-RBF_pca20: 63.64%
+      CM: [[25, 4, 7], [9, 8, 6], [4, 2, 23]]
+   8. Hier-XGBoost_pca20: 63.64%
+      CM: [[27, 3, 6], [10, 6, 7], [5, 1, 23]]
+   9. Stack-RF(basic): 63.64%
+      CM: [[27, 3, 6], [8, 9, 6], [4, 5, 20]]
+  10. Stack-XGB(basic): 63.64%
+      CM: [[28, 3, 5], [8, 9, 6], [5, 5, 19]]
+
+  *** OVERALL BEST: Optuna-Ens
+  *** Accuracy: 77.27%
+  *** F1 Score: 76.82%
+
+  Classification Report:
+              precision    recall  f1-score   support
+
+          AD       0.75      0.83      0.79        36
+         FTD       0.93      0.57      0.70        23
+          CN       0.74      0.86      0.79        29
+
+    accuracy                           0.77        88
+   macro avg       0.80      0.75      0.76        88
+weighted avg       0.79      0.77      0.77        88
+
+
+  Results saved to /kaggle/working/results_mega
+  Total time: 310.2 min
+======================================================================
+  DONE!

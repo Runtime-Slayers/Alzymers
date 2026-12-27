@@ -1,0 +1,13 @@
+{
+  "id": "brr1154/alzheimer-eeg-final-v22-fast",
+  "title": "Alzheimer EEG Final V22 Fast",
+  "code_file": "v22_last_try_efficient_fixed.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "competition_sources": [],
+  "dataset_sources": [],
+  "kernel_sources": []
+}

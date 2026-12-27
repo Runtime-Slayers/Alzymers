@@ -1,0 +1,31 @@
+[RUN] Logging to C:\Users\brr33\Downloads\Alzymers\enhanced_pipeline_log.txt
+======================================================================
+  ENHANCED ALZHEIMER'S EEG DETECTION PIPELINE v2.0
+  Dataset : OpenNeuro ds004504  (AD / FTD / CN)
+  Target  : > 96% accuracy with novel NSDI biomarker
+======================================================================
+[LOAD] participants.tsv -> 88 subjects
+Group
+A    36
+C    29
+F    23
+Name: count, dtype: int64
+  [WARN] sub-004_task-eyesclosed_eeg.set: could not read bytes
+  [WARN] sub-005_task-eyesclosed_eeg.set: could not read bytes
+  [WARN] sub-007_task-eyesclosed_eeg.set: could not read bytes
+[LOAD] Loaded 85 subjects successfully.
+[PREP] Total epochs: 5100  |  AD=1980  FTD=1380  CN=1740
+[FEAT] Enhanced features per epoch: 948
+[FEAT] Extracting for 5100 epochs (parallel)...
+[Parallel(n_jobs=-1)]: Using backend LokyBackend with 12 concurrent workers.
+[Parallel(n_jobs=-1)]: Done  48 tasks      | elapsed:  1.2min
+[Parallel(n_jobs=-1)]: Done 138 tasks      | elapsed:  1.6min
+[Parallel(n_jobs=-1)]: Done 264 tasks      | elapsed:  2.0min
+[Parallel(n_jobs=-1)]: Done 426 tasks      | elapsed:  2.6min
+[Parallel(n_jobs=-1)]: Done 624 tasks      | elapsed:  3.3min
+[Parallel(n_jobs=-1)]: Done 858 tasks      | elapsed:  4.3min
+[Parallel(n_jobs=-1)]: Done 1128 tasks      | elapsed:  5.4min
+[Parallel(n_jobs=-1)]: Done 1434 tasks      | elapsed:  6.3min
+[Parallel(n_jobs=-1)]: Done 1776 tasks      | elapsed:  7.5min
+[Parallel(n_jobs=-1)]: Done 2154 tasks      | elapsed:  8.3min
+[Parallel(n_jobs=-1)]: Done 2568 tasks      | elapsed:  9.6min

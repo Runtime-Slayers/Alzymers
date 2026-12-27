@@ -1,0 +1,9 @@
+﻿**/cache/
+**/data/ds004504/
+**/data/ds004504_*/
+*.set
+*.fdt
+*.npz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

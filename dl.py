@@ -1,0 +1,1 @@
+import os; import sys; reload(sys) if hasattr(sys, 'reload') else None; import kaggle; kaggle.api.kernels_output('brr115433/alzheimer-eeg-mega-pipeline-v3', path='out', file_pattern='.*mega_subj_results.csv', quiet=True)
